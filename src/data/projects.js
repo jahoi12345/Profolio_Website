@@ -1,5 +1,17 @@
 export const projects = [
   {
+    id: 17,
+    title: 'Madrid Metro Reliability Router',
+    category: 'Data Science',
+    description:
+      'Reliability-aware transit routing for Madrid: instead of trusting the timetable, it ranks door-to-door journeys by how likely they are to arrive on time. A month of logged Metro platform displays, EMT bus estimates, weather and events feeds a Monte Carlo model of waits and transfers, with walking graphs for 159 stations built from 3D models. The live demo replays one recorded service day with trains moving across the network, plus pre-computed example journeys.',
+    image: `${import.meta.env.BASE_URL}madrid-metro-sim.webp`,
+    technologies: ['Python', 'FastAPI', 'RAPTOR', 'Monte Carlo', 'SQLite', 'React', 'Leaflet', 'three.js', 'SwiftUI'],
+    liveUrl: 'https://jahoi12345.github.io/MadridMetroSim/',
+    githubUrl: 'https://github.com/jahoi12345/MadridMetroSim',
+    featured: true,
+  },
+  {
     id: 16,
     title: 'Cinematic Grammar Tokenizer',
     category: 'Computer Vision',
